@@ -472,7 +472,7 @@ async function callGPTAPI(prompt: string, openai: OpenAI, logMessage: string): P
 
   try {
     const response = await openai.responses.create({
-      model: "gpt-5-nano",
+      model: "gpt-5.6-luna",
       input: prompt,
       text: {
         verbosity: "low"
@@ -508,7 +508,7 @@ async function batchGPTCalls<T>(
     const { prompt } = createPrompt(item);
     try {
       const response = await openai.responses.create({
-        model: "gpt-5-nano",
+        model: "gpt-5.6-luna",
         input: prompt,
         text: {
           verbosity: "low"

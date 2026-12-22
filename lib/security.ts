@@ -34,7 +34,7 @@ Now classify the incoming query and output exactly the JSON object described abo
 
   try {
     const response = await openai.responses.create({
-      model: "gpt-5-nano",
+      model: "gpt-5.6-luna",
       input: [
         { role: "system", content: prompt },
         { role: "user", content: query }

@@ -81,7 +81,7 @@ export async function generateResponse(
   const userPrompt = buildUserPrompt(userQuery, evidenceItems);
 
   const response = await openai.responses.create({
-    model: "gpt-5-mini",
+    model: "gpt-5.6-terra",
     store: false,
     stream: false,
     instructions: systemPrompt,
