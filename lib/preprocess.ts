@@ -478,7 +478,7 @@ async function callGPTAPI(prompt: string, openai: OpenAI, logMessage: string): P
         verbosity: "low"
       },
       reasoning: {
-        effort: "minimal"
+        effort: "none"
       }
     });
 
@@ -514,7 +514,7 @@ async function batchGPTCalls<T>(
           verbosity: "low"
         },
         reasoning: {
-          effort: "minimal"
+          effort: "none"
         }
       });
       return response.output_text;

@@ -43,7 +43,7 @@ Now classify the incoming query and output exactly the JSON object described abo
         verbosity: "low",
       },
       reasoning: {
-        effort: "minimal"
+        effort: "none"
       }
     });
 
